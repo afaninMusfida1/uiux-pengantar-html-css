@@ -1,0 +1,206 @@
+body {
+    background-color: #ffe6be;
+    /* background: url('htmlcss.jpg'); */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #334155;
+}
+
+.dashboard-header {
+    background: #0f172a;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #3b82f6;
+}
+
+.dashboard-title {
+    margin: 0 0 10px 0;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-subtitle {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+.dashboard-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-card {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+}
+
+.section-card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px 0;
+}
+
+.section-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0 0 20px 0;
+}
+
+.preview-box {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 24px;
+    overflow: auto;
+}
+
+.box h1, .box-dua h1 {
+    color: #ffffff;
+    font-size: 16pt;
+    margin: 0;
+    padding: 10px;
+}
+
+.margin-section .box {
+    background: blue;
+    height: 200px;
+    width: 300px;
+    margin: 20px;
+}
+.margin-section .box-dua {
+    background: red;
+    height: 100px;
+    width: 200px;
+    margin-left: 70px;
+}
+
+.padding-section .box {
+    background: blue;
+    height: 200px;
+    width: 300px;
+    padding: 20px;
+}
+.padding-section .box-dua {
+    background: red;
+    height: 100px;
+    width: 600px;
+    padding-left: 70px;
+}
+
+.font-section .tulisan.satu {
+    color: red; 
+    font-family: sans-serif;
+    font-style: normal;
+}
+.font-section .tulisan_dua {
+    color: green;
+    font-size: 24pt;
+    font-style: italic;
+}
+.font-section .tulisan_tiga {
+    color: red;
+    font-weight: bold;
+    font-style: oblique;
+}
+
+.hyperlink-section .contoh-link,
+.hyperlink-section .contoh-link:link,
+.hyperlink-section .contoh-link:active,
+.hyperlink-section .contoh-link:visited {
+    font-size: 20pt;
+    background: #1ABC9C;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    font-family: sans-serif;
+    display: inline-block;
+}
+.hyperlink-section .contoh-link:hover {
+    background: #16A085;
+}
+
+.text-section .tulisan.kiri { text-align: left; }
+.text-section .tulisan.kanan { text-align: right; }
+.text-section .tulisan.tengah { text-align: center; }
+.text-section .tulisan_justify { text-align: justify; }
+
+.text-section .tulisan_satu {
+    color: blue;
+    text-decoration: underline;
+}
+.text-section .tulisan.dua {
+    text-align: right;
+    text-transform: capitalize;
+    text-decoration: overline;
+}
+.text-section .tulisan.tiga {
+    text-align: center;
+    text-transform: lowercase;
+    text-decoration: line-through;
+    word-spacing: 10px;
+}
+.text-section .tulisan.empat {
+    text-transform: uppercase;
+    text-indent: 30px;
+    line-height: 30px;
+    letter-spacing: 5px;
+}
+
+.position-section .container {
+    position: relative;
+    margin-top: 50px;
+    margin-left: 20px;
+    height: 160px; 
+}
+.position-section .kotak-biru {
+    background-color: blue;
+    color: white;
+    width: 500px; 
+    padding: 20px;
+    position: absolute;
+    top: 50px;
+    left: 100px; 
+}
+.position-section .kotak-merah {
+    background-color: red;
+    color: white;
+    width: 500px; 
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.border-section [id="garis 1"] { border-style: solid; padding: 6px; margin: 5px 0;}
+.border-section [id="garis_2"] { border-style: dotted; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 3"] { border-style: dashed; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 4"] { border-style: double; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 5"] { border-style: groove; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 6"] { border-style: inset; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 7"] { border-style: outset; padding: 6px; margin: 5px 0;}
+.border-section [id="garis 8"] { border-style: ridge; padding: 6px; margin: 5px 0;}
+
+.list-section ul.makanan { list-style-type: square; }
+.list-section ul.minuman { list-style-type: circle; }
+.list-section ol.alamat { list-style-type: upper-alpha; }
+.list-section ol.mobil { list-style-type: upper-roman; }
+
+.float-section .gambar {
+    width: 250px;
+    float: left;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+.float-section .clear {
+    clear: both;
+}
